@@ -6,6 +6,15 @@
     public int ReleaseYear = releaseYear;
     public long Downloads = downloads;
 
+    /*
+    *************
+    nazwa funkcji:           CreateAlbumsCollection
+    opis funkcji:            tworzy listę albumów na podstawie danych zawartych w pliku o ścieżce podanej w parametrze filepath
+    parametry:               filepath – ścieżka do pliku z danymi o albumach
+    zwracany typ i opis:     List<Album> – lista obiektów klasy Album
+    autor:                   000000000
+    *************
+    */
     public static List<Album> CreateAlbumsCollection(string filepath)
     {
         var file = File.ReadAllLines(filepath);
@@ -25,6 +34,15 @@
         return albums;
     }
 
+     /*
+    *************
+    nazwa funkcji:           DisplayAlbumData
+    opis funkcji:            wyświetla pola obiektów Album zawartych w liście w konsoli
+    parametry:               List<Album> albums – lista obiektów klasy Album
+    zwracany typ i opis:     brak
+    autor:                   000000000
+    *************
+    */
     public static void DisplayAlbumData(List<Album> albums)
     {
         foreach (var album in albums)
